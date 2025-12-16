@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+dataset/
+*.csv
+*.tsv
+*.zip
+
+# ML models
+*.pkl
+*.h5
+*.pt
+*.joblib
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
